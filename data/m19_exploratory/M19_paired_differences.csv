@@ -1,0 +1,31 @@
+dataset,sign,comparison,n_eval,n_agree,diff_AUROC,diff_AUROC_CI,diff_AP,diff_AP_CI,diff_sensitivity,diff_sensitivity_CI,diff_specificity,diff_specificity_CI,diff_Brier,diff_Brier_CI,diff_delta_kappa,diff_delta_kappa_CI
+center2,black_dots,PanDerm_base_LP - AA-TrichoNet,614,601.0,-0.0804,-0.080 (-0.110 to -0.053),-0.092,-0.092 (-0.131 to -0.055),-0.1045,-0.105 (-0.154 to -0.053),-0.0979,-0.098 (-0.148 to -0.047),0.0845,0.085 (0.063 to 0.106),-0.1697,-0.170 (-0.229 to -0.110)
+center2,black_dots,PanDerm_Large_LP - AA-TrichoNet,614,601.0,-0.0948,-0.095 (-0.127 to -0.066),-0.0957,-0.096 (-0.132 to -0.061),-0.0035,-0.003 (-0.054 to 0.045),-0.263,-0.263 (-0.319 to -0.212),0.0619,0.062 (0.042 to 0.083),-0.2037,-0.204 (-0.269 to -0.140)
+center2,black_dots,PanDerm_Large_LP - PanDerm_base_LP,614,601.0,-0.0145,-0.014 (-0.042 to 0.013),-0.0037,-0.004 (-0.036 to 0.029),0.101,0.101 (0.051 to 0.150),-0.1651,-0.165 (-0.222 to -0.109),-0.0226,-0.023 (-0.039 to -0.008),-0.0341,-0.034 (-0.096 to 0.032)
+center2,broken_hairs,PanDerm_base_LP - AA-TrichoNet,616,604.0,-0.0454,-0.045 (-0.092 to -0.001),-0.0206,-0.021 (-0.078 to 0.039),-0.4157,-0.416 (-0.493 to -0.338),0.4087,0.409 (0.356 to 0.459),-0.0864,-0.086 (-0.126 to -0.045),0.0454,0.045 (-0.025 to 0.118)
+center2,broken_hairs,PanDerm_Large_LP - AA-TrichoNet,616,604.0,-0.0503,-0.050 (-0.095 to -0.007),-0.0369,-0.037 (-0.088 to 0.018),-0.4494,-0.449 (-0.527 to -0.373),0.4658,0.466 (0.414 to 0.516),-0.0894,-0.089 (-0.128 to -0.049),0.0678,0.068 (-0.005 to 0.137)
+center2,broken_hairs,PanDerm_Large_LP - PanDerm_base_LP,616,604.0,-0.005,-0.005 (-0.035 to 0.025),-0.0163,-0.016 (-0.047 to 0.018),-0.0337,-0.034 (-0.102 to 0.038),0.0571,0.057 (0.019 to 0.096),-0.003,-0.003 (-0.012 to 0.006),0.0224,0.022 (-0.035 to 0.079)
+center2,yellow_dots,PanDerm_base_LP - AA-TrichoNet,609,592.0,-0.0153,-0.015 (-0.049 to 0.018),0.0165,0.016 (-0.024 to 0.055),0.3891,0.389 (0.331 to 0.444),-0.6519,-0.652 (-0.708 to -0.596),-0.1147,-0.115 (-0.139 to -0.089),-0.1525,-0.153 (-0.221 to -0.080)
+center2,yellow_dots,PanDerm_Large_LP - AA-TrichoNet,609,592.0,-0.0057,-0.006 (-0.039 to 0.028),0.0314,0.031 (-0.011 to 0.071),0.0853,0.085 (0.028 to 0.140),-0.0348,-0.035 (-0.082 to 0.012),0.0278,0.028 (0.012 to 0.044),0.0496,0.050 (-0.004 to 0.101)
+center2,yellow_dots,PanDerm_Large_LP - PanDerm_base_LP,609,592.0,0.0097,0.010 (-0.024 to 0.040),0.015,0.015 (-0.015 to 0.043),-0.3038,-0.304 (-0.358 to -0.249),0.6171,0.617 (0.562 to 0.671),0.1425,0.143 (0.116 to 0.169),0.2021,0.202 (0.132 to 0.270)
+EXT01,black_dots,PanDerm_base_LP - AA-TrichoNet,206,205.0,-0.0919,-0.092 (-0.153 to -0.034),-0.0615,-0.061 (-0.116 to -0.013),-0.124,-0.124 (-0.218 to -0.024),-0.0824,-0.082 (-0.167 to 0.000),0.1186,0.119 (0.079 to 0.160),-0.1992,-0.199 (-0.302 to -0.100)
+EXT01,black_dots,PanDerm_Large_LP - AA-TrichoNet,206,205.0,-0.059,-0.059 (-0.108 to -0.014),-0.0412,-0.041 (-0.078 to -0.007),0.1901,0.190 (0.106 to 0.275),-0.3176,-0.318 (-0.414 to -0.220),-0.0015,-0.001 (-0.036 to 0.035),-0.0829,-0.083 (-0.204 to 0.035)
+EXT01,black_dots,PanDerm_Large_LP - PanDerm_base_LP,206,205.0,0.0329,0.033 (-0.016 to 0.084),0.0203,0.020 (-0.022 to 0.065),0.314,0.314 (0.225 to 0.403),-0.2353,-0.235 (-0.333 to -0.141),-0.1201,-0.120 (-0.157 to -0.084),0.1163,0.116 (-0.004 to 0.223)
+EXT01,broken_hairs,PanDerm_base_LP - AA-TrichoNet,205,203.0,-0.0839,-0.084 (-0.157 to -0.012),-0.0648,-0.065 (-0.154 to 0.019),-0.1053,-0.105 (-0.209 to 0.000),-0.0465,-0.047 (-0.143 to 0.050),0.0158,0.016 (-0.029 to 0.060),-0.1486,-0.149 (-0.271 to -0.029)
+EXT01,broken_hairs,PanDerm_Large_LP - AA-TrichoNet,205,203.0,-0.056,-0.056 (-0.128 to 0.020),-0.0323,-0.032 (-0.123 to 0.047),-0.3684,-0.368 (-0.493 to -0.247),0.3101,0.310 (0.226 to 0.393),0.0297,0.030 (-0.024 to 0.082),-0.0509,-0.051 (-0.180 to 0.074)
+EXT01,broken_hairs,PanDerm_Large_LP - PanDerm_base_LP,205,203.0,0.0279,0.028 (-0.016 to 0.075),0.0324,0.032 (-0.022 to 0.079),-0.2632,-0.263 (-0.371 to -0.162),0.3566,0.357 (0.270 to 0.439),0.0139,0.014 (-0.008 to 0.036),0.0977,0.098 (-0.015 to 0.209)
+EXT01,yellow_dots,PanDerm_base_LP - AA-TrichoNet,204,203.0,-0.0281,-0.028 (-0.098 to 0.050),0.0003,0.000 (-0.024 to 0.029),-0.025,-0.025 (-0.102 to 0.052),-0.0227,-0.023 (-0.178 to 0.136),0.1,0.100 (0.058 to 0.141),-0.0144,-0.014 (-0.091 to 0.068)
+EXT01,yellow_dots,PanDerm_Large_LP - AA-TrichoNet,204,203.0,-0.0554,-0.055 (-0.133 to 0.022),-0.0125,-0.012 (-0.041 to 0.016),-0.3312,-0.331 (-0.410 to -0.253),0.1591,0.159 (0.028 to 0.293),0.2869,0.287 (0.238 to 0.336),-0.137,-0.137 (-0.210 to -0.064)
+EXT01,yellow_dots,PanDerm_Large_LP - PanDerm_base_LP,204,203.0,-0.0273,-0.027 (-0.087 to 0.031),-0.0127,-0.013 (-0.034 to 0.006),-0.3062,-0.306 (-0.387 to -0.235),0.1818,0.182 (0.054 to 0.314),0.1869,0.187 (0.158 to 0.218),-0.1226,-0.123 (-0.190 to -0.055)
+internal341_physician_consensus,black_dots,PanDerm_base_LP - AA-TrichoNet,341,,-0.0451,-0.045 (-0.087 to -0.009),,,,,,,,,,
+internal341_physician_consensus,black_dots,PanDerm_Large_LP - AA-TrichoNet,341,,-0.0319,-0.032 (-0.067 to 0.003),,,,,,,,,,
+internal341_box_label,black_dots,PanDerm_base_LP - AA-TrichoNet,341,,-0.0394,-0.039 (-0.072 to -0.006),,,,,,,,,,
+internal341_box_label,black_dots,PanDerm_Large_LP - AA-TrichoNet,341,,-0.039,-0.039 (-0.073 to -0.005),,,,,,,,,,
+internal341_physician_consensus,broken_hairs,PanDerm_base_LP - AA-TrichoNet,341,,-0.0838,-0.084 (-0.131 to -0.034),,,,,,,,,,
+internal341_physician_consensus,broken_hairs,PanDerm_Large_LP - AA-TrichoNet,341,,-0.0431,-0.043 (-0.092 to 0.003),,,,,,,,,,
+internal341_box_label,broken_hairs,PanDerm_base_LP - AA-TrichoNet,341,,-0.0624,-0.062 (-0.114 to -0.009),,,,,,,,,,
+internal341_box_label,broken_hairs,PanDerm_Large_LP - AA-TrichoNet,341,,-0.042,-0.042 (-0.087 to 0.001),,,,,,,,,,
+internal341_physician_consensus,yellow_dots,PanDerm_base_LP - AA-TrichoNet,341,,-0.1082,-0.108 (-0.166 to -0.055),,,,,,,,,,
+internal341_physician_consensus,yellow_dots,PanDerm_Large_LP - AA-TrichoNet,341,,-0.1106,-0.111 (-0.165 to -0.057),,,,,,,,,,
+internal341_box_label,yellow_dots,PanDerm_base_LP - AA-TrichoNet,341,,-0.0372,-0.037 (-0.073 to -0.002),,,,,,,,,,
+internal341_box_label,yellow_dots,PanDerm_Large_LP - AA-TrichoNet,341,,-0.0186,-0.019 (-0.055 to 0.019),,,,,,,,,,

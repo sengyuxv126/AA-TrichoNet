@@ -1,0 +1,13 @@
+method,sign,n_images,n_pos_images,image_pos_rate,image_pos_rate_CI,n_cases,n_pos_cases,case_pos_rate,case_pos_rate_CI,AA341_vs_AGA250_AUROC
+AA-TrichoNet,black_dots,250,0.0,0.0,0.000 (0.000 to 0.000),123.0,0.0,0.0,0.000 (0.000 to 0.030),0.9188
+AA-TrichoNet,broken_hairs,250,3.0,0.012,0.012 (0.000 to 0.028),123.0,3.0,0.0244,0.024 (0.008 to 0.069),0.7835
+AA-TrichoNet,yellow_dots,250,6.0,0.024,0.024 (0.004 to 0.049),123.0,5.0,0.0407,0.041 (0.017 to 0.092),0.7894
+AA-TrichoNet,"max(black_dots, broken_hairs)",250,,,,,,,,0.8741
+PanDerm_base_LP,black_dots,250,5.0,0.02,0.020 (0.004 to 0.040),123.0,5.0,0.0407,0.041 (0.017 to 0.092),0.769
+PanDerm_base_LP,broken_hairs,250,16.0,0.064,0.064 (0.037 to 0.097),123.0,16.0,0.1301,0.130 (0.082 to 0.201),0.6653
+PanDerm_base_LP,yellow_dots,250,36.0,0.144,0.144 (0.095 to 0.199),123.0,27.0,0.2195,0.220 (0.155 to 0.301),0.7361
+PanDerm_base_LP,"max(black_dots, broken_hairs)",250,,,,,,,,0.7805
+PanDerm_Large_LP,black_dots,250,3.0,0.012,0.012 (0.000 to 0.028),123.0,3.0,0.0244,0.024 (0.008 to 0.069),0.7979
+PanDerm_Large_LP,broken_hairs,250,13.0,0.052,0.052 (0.024 to 0.083),123.0,12.0,0.0976,0.098 (0.057 to 0.163),0.6724
+PanDerm_Large_LP,yellow_dots,250,66.0,0.264,0.264 (0.204 to 0.325),123.0,52.0,0.4228,0.423 (0.339 to 0.511),0.6534
+PanDerm_Large_LP,"max(black_dots, broken_hairs)",250,,,,,,,,0.8004
